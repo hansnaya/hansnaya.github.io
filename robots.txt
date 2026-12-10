@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hansnaya.github.io/sitemap.xml
+Sitemap: https://hansnaya.github.io/marketing/sitemap.xml
