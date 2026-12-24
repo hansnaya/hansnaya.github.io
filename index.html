@@ -1,5 +1,24 @@
 <!DOCTYPE html>
 <html lang="ko">
+    <style>
+    /* 메인 배너 이미지 및 높이 */
+    #banner {
+        background-image: url('/images/banner.webp') !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        height: 350px !important;
+        min-height: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* 모바일 배너 높이 */
+    @media screen and (max-width: 736px) {
+        #banner {
+            height: 230px !important;
+        }
+    }
+</style>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
