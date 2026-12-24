@@ -1,0 +1,10 @@
+name: Homepage SEO
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    uses: hansnaya/marketing/.github/workflows/seo-audit.yml@main
