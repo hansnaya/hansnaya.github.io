@@ -72,6 +72,37 @@
     .seo-faq details {padding:15px}
 }
 </style>
+<style>
+#nav > ul > li > a.contact-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    min-height: 44px;
+    padding: 10px 22px;
+    background: #0969da;
+    color: #fff;
+    border: 1px solid #58b9ff;
+    border-radius: 9px;
+    font-weight: 700;
+    line-height: 1.35;
+    white-space: nowrap;
+    text-decoration: none;
+}
+#nav > ul > li > a.contact-link:hover,
+#nav > ul > li > a.contact-link:focus-visible {
+    background: #0055b8;
+    color: #fff;
+}
+#nav > ul > li > a.contact-link:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+@media (max-width: 980px) {
+    #nav > ul {align-items: center; row-gap: 8px}
+    #nav > ul > li > a.contact-link {padding: 8px 14px; font-size: 15px}
+}
+</style>
 </head>
 
 <body>
@@ -93,7 +124,7 @@
                 <li><a href="/marketing/categories/">카테고리</a></li>
                 <li><a href="/marketing/tags/">태그</a></li>
                 <li><a href="/marketing/archives/">전체 글</a></li>
-                <li><a href="https://t.me/Hanstarget" target="_blank" rel="noopener noreferrer" aria-label="문의하기 (텔레그램, 새 탭)">문의하기</a></li>
+                <li><a class="contact-link" href="https://t.me/Hanstarget" target="_blank" rel="noopener noreferrer" aria-label="문의하기 (텔레그램, 새 탭)">문의하기</a></li>
             </ul>
         </nav>
     </header>
